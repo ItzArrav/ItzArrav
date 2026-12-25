@@ -86,7 +86,7 @@
 
 ### Background, Education & Credentials
 
-- **Experience:** System Engineer Intern — *DataFlask, Noida* (Linux server admin, Docker containerization, Jenkins CI/CD, DNS/firewalls, Bash backup & cleanup automation)
+- **Experience:** System Engineer — *DataFlask, Noida* (Linux server admin, Docker containerization, Jenkins CI/CD, DNS/firewalls, Bash backup & cleanup automation)
 - **Education:** MCA (2026–2028), SRM IST, Chennai · BCA (2022–2025), Amity Institute of Information Technology, Amity University Patna
 - **AWS Credentials:** AWS Partner: Technical Accredited (Training Badge) · AWS Knowledge: Cloud Essentials (Training Badge)
 - **Currently learning:** Rust (building low-memory Windows & Linux tools with `egui` and `whisper.cpp`)
