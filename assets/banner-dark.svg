@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Arrav Pulkit — Cloud, AI &amp; Full-Stack Developer">
+  <rect x="1" y="1" width="1198" height="258" rx="22" fill="#131410" stroke="rgba(240,238,230,0.14)" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="#ff5a2b"/>
+
+  <!-- subtle right geometric grid lines -->
+  <g stroke="rgba(240,238,230,0.06)" stroke-width="1">
+    <line x1="880" y1="0" x2="880" y2="260"/>
+    <line x1="960" y1="0" x2="960" y2="260"/>
+    <line x1="1040" y1="0" x2="1040" y2="260"/>
+    <line x1="1120" y1="0" x2="1120" y2="260"/>
+    <line x1="840" y1="65" x2="1200" y2="65"/>
+    <line x1="840" y1="130" x2="1200" y2="130"/>
+    <line x1="840" y1="195" x2="1200" y2="195"/>
+  </g>
+
+  <!-- brand mark -->
+  <g transform="translate(56, 48) scale(0.95)">
+    <rect width="64" height="64" rx="15" fill="#1f201a" stroke="rgba(240,238,230,0.16)" stroke-width="1.5"/>
+    <path d="M14 47 32 15l18 32M21.5 37h21" fill="none" stroke="#ff5a2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="44" width="7" height="7" rx="1.5" fill="#edeae3"/>
+  </g>
+
+  <!-- status tag -->
+  <text x="136" y="84" fill="#a8a59a" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="0.04em">AVAILABLE FOR FREELANCE  /  NOIDA, INDIA</text>
+
+  <!-- right portfolio pill -->
+  <g transform="translate(944, 58)">
+    <rect width="200" height="40" rx="20" fill="#1c1d18" stroke="rgba(240,238,230,0.18)" stroke-width="1.2"/>
+    <circle cx="22" cy="20" r="4.5" fill="#ff5a2b"/>
+    <text x="36" y="25" fill="#f0eee6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="500">itzarrav.github.io</text>
+  </g>
+
+  <!-- main name + accent cursor -->
+  <text x="56" y="176" fill="#f0eee6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="600" letter-spacing="-2.4">Arrav Pulkit</text>
+  <rect x="434" y="128" width="8" height="49" rx="2" fill="#ff5a2b"/>
+
+  <!-- subtitle -->
+  <text x="58" y="217" fill="#a8a59a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="-0.2">Cloud, AI &amp; Full-Stack Developer  ·  Noida, India</text>
+
+  <!-- bottom right stack tag -->
+  <text x="1144" y="215" text-anchor="end" fill="#ff5a2b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="0.04em">AWS · RAG · DOCKER · K8S · RUST</text>
+</svg>
